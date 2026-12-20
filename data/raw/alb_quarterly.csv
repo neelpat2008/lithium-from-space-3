@@ -1,0 +1,40 @@
+quarter,period_end,segment_name,segment_net_sales_musd,segment_adj_ebitda_musd,volume_yoy_pct,price_yoy_pct,release_date,release_timing,source_url
+2017Q1,2017-03-31,Lithium (product line of Lithium and Advanced Materials),216.2,99.9,,,2017-05-03,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591317000019/a1q17earningsreleaseexhibi.htm
+2017Q2,2017-06-30,Lithium (product line of Lithium and Advanced Materials),243.8,115.2,,,2017-08-07,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591317000028/a2q17earningsreleaseexhibi.htm
+2017Q3,2017-09-30,Lithium (product line of Lithium and Advanced Materials),269.2,112.9,,,2017-11-08,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591317000034/a3q17earningsreleaseexhibi.htm
+2017Q4,2017-12-31,Lithium (product line of Lithium and Advanced Materials),289.6,118.7,,,2018-02-27,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591318000002/a4q17earningsreleaseexhibi.htm
+2018Q1,2018-03-31,Lithium,298.0,131.0,,,2018-05-09,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591318000021/a1q18earningsreleaseexhibi.htm
+2018Q2,2018-06-30,Lithium,317.6,141.6,,,2018-08-07,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591318000037/a2q18earningsreleaseexhibi.htm
+2018Q3,2018-09-30,Lithium,270.9,113.6,,,2018-11-07,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591318000045/a3q18earningsreleaseexhibi.htm
+2018Q4,2018-12-31,Lithium,341.6,144.5,,4.0,2019-02-20,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591319000015/a4q18earningsreleaseexhibi.htm
+2019Q1,2019-03-31,Lithium,291.9,115.6,,,2019-05-08,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591319000041/a1q19earningsreleaseexhibi.htm
+2019Q2,2019-06-30,Lithium,324.8,141.8,,,2019-08-07,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591319000076/a2q19earningsreleaseexhibi.htm
+2019Q3,2019-09-30,Lithium,330.4,127.5,,1.0,2019-11-06,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591319000097/a3q19earningsreleaseex.htm
+2019Q4,2019-12-31,Lithium,411.1,140.1,27.0,0.0,2020-02-19,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591320000035/a4q19earningsreleaseex.htm
+2020Q1,2020-03-31,Lithium,236.8,78.6,,,2020-05-06,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591320000099/a1q20earningsreleaseex.htm
+2020Q2,2020-06-30,Lithium,283.7,94.5,,,2020-08-05,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591320000141/a2q20earningsreleaseex.htm
+2020Q3,2020-09-30,Lithium,265.6,97.8,,,2020-11-04,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591320000163/a3q20earningsreleaseex.htm
+2020Q4,2020-12-31,Lithium,358.6,122.1,,,2021-02-17,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591321000015/a4q20earningsreleaseex991.htm
+2021Q1,2021-03-31,Lithium,279.0,106.4,,,2021-05-05,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591321000096/a1q21earningsreleaseex991.htm
+2021Q2,2021-06-30,Lithium,320.3,109.4,17.0,-4.0,2021-08-04,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591321000147/a2q21earningsreleaseex991.htm
+2021Q3,2021-09-30,Lithium,359.2,125.4,30.0,5.0,2021-11-03,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591321000178/a3q21earningsreleaseex991.htm
+2021Q4,2021-12-31,Lithium,404.7,138.2,-5.0,18.0,2022-02-16,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591322000017/a4q21earningsreleaseex991.htm
+2022Q1,2022-03-31,Lithium,550.3,308.6,31.0,66.0,2022-05-04,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591322000101/a1q22earningsreleaseex991.htm
+2022Q2,2022-06-30,Lithium,891.5,495.2,18.0,160.0,2022-08-03,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591322000134/a2q22earningsreleaseex991.htm
+2022Q3,2022-09-30,Lithium,1501.1,1111.2,20.0,298.0,2022-11-02,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591322000165/a3q22earningsreleaseex991.htm
+2022Q4,2022-12-31,Lithium,2066.0,1187.6,82.0,328.0,2023-02-15,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591323000035/a4q22earningsreleaseex991.htm
+2023Q1,2023-03-31,Energy Storage,1943.7,1406.2,18.0,301.0,2023-05-03,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591323000113/a1q23earningsreleaseex991.htm
+2023Q2,2023-06-30,Energy Storage,1763.1,932.0,36.0,87.0,2023-08-02,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591323000164/a2q23earningsreleaseex991.htm
+2023Q3,2023-09-30,Energy Storage,1697.2,407.5,40.0,-17.0,2023-11-01,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591323000178/a3q23earningsreleaseex991.htm
+2023Q4,2023-12-31,Energy Storage,1675.1,-338.3,35.0,-50.0,2024-02-14,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591324000014/a4q23earningsreleaseex991.htm
+2024Q1,2024-03-31,Energy Storage,800.9,198.0,31.0,-89.0,2024-05-01,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591324000098/a1q24earningsreleaseex991.htm
+2024Q2,2024-06-30,Energy Storage,830.1,283.0,37.0,-89.0,2024-07-31,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591324000137/a2q24earningsreleaseex991.htm
+2024Q3,2024-09-30,Energy Storage,767.3,142.9,16.0,-71.0,2024-11-06,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591324000156/a3q24earningsreleaseex991.htm
+2024Q4,2024-12-31,Energy Storage,616.8,133.7,-10.0,-53.0,2025-02-12,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591325000023/a4q24earningsreleaseex991.htm
+2025Q1,2025-03-31,Energy Storage,524.6,186.4,0.0,-34.0,2025-04-30,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591325000081/a1q25earningsreleaseex991.htm
+2025Q2,2025-06-30,Energy Storage,717.7,219.7,15.0,-28.0,2025-07-30,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591325000128/a2q25earningsreleaseex991.htm
+2025Q3,2025-09-30,Energy Storage,708.8,124.1,8.0,-16.0,2025-11-05,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591325000160/a3q25earningsreleaseex991.htm
+2025Q4,2025-12-31,Energy Storage,759.1,167.1,17.0,6.0,2026-02-11,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591326000016/a4q25earningsreleaseex991.htm
+2026Q1,2026-03-31,Energy Storage,891.2,551.4,14.0,51.0,2026-05-06,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591326000070/a1q26earningsreleaseex991.htm
+2026Q2,2026-06-30,Energy Storage,1276.7,723.5,11.0,73.0,2026-08-05,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591326000101/a2q26earningsreleaseex991.htm
+2026Q3,2026-09-30,Energy Storage,1118.8,559.8,-18.8,68.0,2026-11-04,after_close,https://www.sec.gov/Archives/edgar/data/915913/000091591326000128/a3q26earningsreleaseex991.htm

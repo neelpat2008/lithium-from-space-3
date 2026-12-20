@@ -1,0 +1,51 @@
+{
+  "source": "https://overpass-api.de/api/interpreter",
+  "n_features": 480,
+  "pond_operator_tags_by_complex": {
+    "ALB_South": {
+      "Albemarle": 89,
+      "SQM": 0,
+      "untagged": 24
+    },
+    "SQM_Central": {
+      "Albemarle": 0,
+      "SQM": 9,
+      "untagged": 192
+    },
+    "SQM_North": {
+      "Albemarle": 0,
+      "SQM": 0,
+      "untagged": 151
+    },
+    "outside": {
+      "Albemarle": 0,
+      "SQM": 0,
+      "untagged": 5
+    }
+  },
+  "operator_sites": [
+    {
+      "osm_id": 865802731,
+      "name": "Planta Salar Atacama Albemarle",
+      "operator": "Albemarle",
+      "area_km2": 40.3,
+      "share_of_complex": {
+        "SQM_North": 0.0,
+        "SQM_Central": 0.0,
+        "ALB_South": 0.995
+      }
+    },
+    {
+      "osm_id": 865810492,
+      "name": "SQM Salar de Atacama",
+      "operator": "SQM",
+      "area_km2": 235.8,
+      "share_of_complex": {
+        "SQM_North": 1.0,
+        "SQM_Central": 1.0,
+        "ALB_South": 0.0
+      }
+    }
+  ],
+  "ponds_tagged_with_other_operator": 0
+}

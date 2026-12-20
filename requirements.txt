@@ -1,0 +1,20 @@
+All latest updated versions as of December 2026.
+
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+rasterio
+shapely
+pyproj
+affine
+pystac-client
+planetary-computer
+requests
+joblib
+yfinance
+openpyxl
+xlrd
+matplotlib
+pillow

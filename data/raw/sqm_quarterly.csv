@@ -1,0 +1,40 @@
+quarter,period_end,lithium_sales_kt,lithium_chile_kt,chile_basis,lithium_revenue_musd,lithium_chile_revenue_musd,lithium_avg_price_usd_t,potash_sales_kt,release_date,release_timing,source_url
+2017Q1,2017-03-31,12.3,12.3,"segment total, all Chile",155.9,155.9,12675,395.1,2017-05-17,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420417028263/v467334_6k.htm
+2017Q2,2017-06-30,11.5,11.5,"segment total, all Chile",151.1,151.1,13139,281.1,2017-08-23,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420417044853/v473956_6k.htm
+2017Q3,2017-09-30,12.7,12.7,"segment total, all Chile",167.8,167.8,13213,406.1,2017-11-22,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420417060757/tv480207_6k.htm
+2017Q4,2017-12-31,13.2,13.2,"segment total, all Chile",179.4,179.4,13591,262.0,2018-02-28,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420418012029/tv487447_6k.htm
+2018Q1,2018-03-31,10.0,10.0,"segment total, all Chile",164.2,164.2,16400,163.0,2018-05-23,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420418030638/tv494991_6k.htm
+2018Q2,2018-06-30,11.1,11.1,"segment total, all Chile",183.9,183.9,16568,290.1,2018-08-22,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420418045998/tv501574_6k.htm
+2018Q3,2018-09-30,9.3,9.3,"segment total, all Chile",152.8,152.8,16500,249.3,2018-11-21,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420418061281/tv507792_6-k.htm
+2018Q4,2018-12-31,14.7,14.7,"segment total, all Chile",233.9,233.9,15912,129.4,2019-02-28,before_open,https://www.sec.gov/Archives/edgar/data/909037/000114420419010744/tv514951_6k.htm
+2019Q1,2019-03-31,10.6,10.6,"segment total, all Chile",155.0,155.0,14600,124.6,2019-05-22,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420419027800/tv522301_6k.htm
+2019Q2,2019-06-30,12.1,12.1,"segment total, all Chile",138.5,138.5,11446,116.5,2019-08-21,after_close,https://www.sec.gov/Archives/edgar/data/909037/000114420419041007/tv528131_6k.htm
+2019Q3,2019-09-30,11.3,11.3,"segment total, all Chile",112.5,112.5,9956,213.2,2019-11-20,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465919065966/tm1923555d1_6k.htm
+2019Q4,2019-12-31,11.0,11.0,"segment total, all Chile",99.7,99.7,9064,143.0,2020-03-02,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465920028158/tm2011496d1_6k.htm
+2020Q1,2020-03-31,8.6,8.6,"segment total, all Chile",65.3,65.3,7593,129.0,2020-05-19,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465920063959/tm2020276d1_6k.htm
+2020Q2,2020-06-30,12.6,12.6,"segment total, all Chile",85.9,85.9,6817,105.7,2020-08-19,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465920097027/tm2029057d1_6k.htm
+2020Q3,2020-09-30,17.7,17.7,"segment total, all Chile",95.3,95.3,5384,247.5,2020-11-18,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465920127029/tm2036399-1_6k.htm
+2020Q4,2020-12-31,25.8,25.8,"segment total, all Chile",136.9,136.9,5300,244.6,2021-03-03,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465921031700/tm218612d1_6k.htm
+2021Q1,2021-03-31,23.9,23.9,"segment total, all Chile",135.2,135.2,5657,202.2,2021-05-19,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465921069566/tm2117032d2_6k.htm
+2021Q2,2021-06-30,24.2,24.2,"segment total, all Chile",163.0,163.0,6736,184.5,2021-08-19,before_open,https://www.sec.gov/Archives/edgar/data/909037/000110465921107532/tm2125476d1_6k.htm
+2021Q3,2021-09-30,22.0,22.0,"segment total, all Chile",185.2,185.2,8418,201.8,2021-11-17,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465921140773/tm2133293d1_6k.htm
+2021Q4,2021-12-31,31.1,31.1,"segment total, all Chile",452.7,452.7,14600,304.6,2022-03-02,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465922029597/tm228266d1_6k.htm
+2022Q1,2022-03-31,38.1,38.1,"segment total, all Chile",1446.4,1446.4,38000,141.7,2022-05-18,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465922062661/tm2216026d1_6k.htm
+2022Q2,2022-06-30,34.2,34.2,"segment total, all Chile",1846.6,1846.6,54000,177.6,2022-08-17,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465922092320/tm2223770d2_6k.htm
+2022Q3,2022-09-30,41.6,41.6,"segment total, all Chile",2334.9,2334.9,56000,62.7,2022-11-16,after_close,https://www.sec.gov/Archives/edgar/data/909037/000110465922119647/tm2230795d1_6k.htm
+2022Q4,2022-12-31,43.0,43.0,"segment total, all Chile",2525.1,2525.1,58723,98.6,2023-03-01,after_close,https://www.sec.gov/Archives/edgar/data/909037/000155837023002638/tmb-20230302x6k.htm
+2023Q1,2023-03-31,32.3,32.3,"segment total, all Chile",1646.2,1646.2,50966,137.5,2023-05-17,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903723000029/tmb-20230517x6k.htm
+2023Q2,2023-06-30,43.1,43.1,"segment total, all Chile",1464.6,1464.6,33981,124.3,2023-08-16,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903723000050/tmb-20230816x6k.htm
+2023Q3,2023-09-30,43.3,43.3,"segment total, all Chile",1277.9,1277.9,29513,168.7,2023-11-15,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903723000065/a6-k_3q2023earningsrelease.htm
+2023Q4,2023-12-31,51.3,51.3,"segment total, all Chile",791.4,791.4,15427,112.5,2024-02-28,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903724000010/a6-k_4q2023earningsrelease.htm
+2024Q1,2024-03-31,43.5,43.5,"segment total, all Chile",547.4,547.4,12600,163.4,2024-05-23,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903724000041/a6-k_1q2024earningsrelease.htm
+2024Q2,2024-06-30,52.3,52.3,"segment total, all Chile",664.7,664.7,12700,189.5,2024-08-21,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903724000051/a6-k_2q2024earningsrelease.htm
+2024Q3,2024-09-30,51.2,51.2,"segment total, all Chile",497.2,497.2,9700,175.7,2024-11-20,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903724000068/a6-k_3q2024earningsrelease.htm
+2024Q4,2024-12-31,58.0,54.0,estimate: segment 58.0 kt less about 4.0 kt Mt Holland (no split published),532.0,,9172,166.4,2025-03-04,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903725000007/a6-k_4q2024earningsrelease.htm
+2025Q1,2025-03-31,55.0,52.3,"Chile only (Novandino), as reported",502.9,487.4,9319,100.8,2025-05-28,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903725000026/a6-k_1q2025earningsrelease.htm
+2025Q2,2025-06-30,53.1,51.7,"Chile only (Novandino), as reported",445.2,438.1,8474,85.3,2025-08-20,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903725000032/a6-k_2q2025earningsrelease.htm
+2025Q3,2025-09-30,72.9,62.9,"Chile only (Novandino), as reported",603.7,552.1,8800,66.8,2025-11-18,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903725000042/a6-k_3q2025earningsrelease.htm
+2025Q4,2025-12-31,76.9,66.2,"Chile only (Novandino), as reported",736.5,661.1,10000,74.8,2026-02-27,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903726000012/a6-k_4q2025earningsrelease.htm
+2026Q1,2026-03-31,69.0,62.4,"Chile only (Novandino), as reported",1185.5,1110.3,17800,69.1,2026-05-26,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903726000026/a6-k_1q2026earningsrelease.htm
+2026Q2,2026-06-30,84.1,75.8,"Chile only (Novandino), as reported",1779.2,1654.4,21800,79.8,2026-08-19,before_open,https://www.sec.gov/Archives/edgar/data/909037/000090903726000034/a6-k_2q2026earningsrelease.htm
+2026Q3,2026-09-30,78.9,73.3,"Chile only (Novandino), as reported",1517.0,1436.7,19600,47.6,2026-11-17,after_close,https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm

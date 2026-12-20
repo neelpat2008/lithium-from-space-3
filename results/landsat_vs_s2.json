@@ -1,0 +1,42 @@
+{
+ "n_landsat_months": 164,
+ "n_landsat_bad": 2,
+ "landsat_wet_crust_months": [
+  "2015-01"
+ ],
+ "total": {
+  "n_level": 127,
+  "corr_level": 0.9380419850734872,
+  "mean_landsat_km2": 44.12171968503937,
+  "mean_s2_km2": 40.31262677165354,
+  "n_yoy": 113,
+  "corr_yoy": 0.9191713225473083
+ },
+ "SQM_North": {
+  "n_level": 127,
+  "corr_level": 0.9765043618741672,
+  "mean_landsat_km2": 13.605118110236221,
+  "mean_s2_km2": 12.37531968503937,
+  "n_yoy": 113,
+  "corr_yoy": 0.9721025411813209
+ },
+ "SQM_Central": {
+  "n_level": 127,
+  "corr_level": 0.9318195949045955,
+  "mean_landsat_km2": 21.39506456692913,
+  "mean_s2_km2": 19.546154330708664,
+  "n_yoy": 113,
+  "corr_yoy": 0.8515905945168073
+ },
+ "ALB_South": {
+  "n_level": 127,
+  "corr_level": 0.9801391348747183,
+  "mean_landsat_km2": 9.121537007874016,
+  "mean_s2_km2": 8.39115275590551,
+  "n_yoy": 113,
+  "corr_yoy": 0.9206729038835914
+ },
+ "label_box_balanced_accuracy_all_production_forest": 0.9922176581573519,
+ "label_box_balanced_accuracy_test_months_production_forest": 0.9956030275088181,
+ "label_box_balanced_accuracy_test_months_holdout_forest": 0.9913074444008287
+}

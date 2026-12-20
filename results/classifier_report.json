@@ -1,0 +1,773 @@
+{
+  "test_months": [
+    "2020-10",
+    "2024-03"
+  ],
+  "train_months": [
+    "2017-04",
+    "2019-02",
+    "2022-07",
+    "2026-11"
+  ],
+  "n_boxes": 316,
+  "pixels_per_class": {
+    "background": 155714,
+    "brine": 36380,
+    "salt": 19187
+  },
+  "boxes_per_class": {
+    "background": 85,
+    "brine": 175,
+    "salt": 56
+  },
+  "mndwi_threshold": {
+    "threshold": 0.32,
+    "train_balanced_accuracy": 0.9710992781064292,
+    "test": {
+      "overall_accuracy": 0.9260920471944519,
+      "balanced_accuracy": 0.9475061213251164,
+      "kappa": 0.8186819010733001,
+      "f1_per_class": {
+        "True": 0.8691102816856477,
+        "False": 0.9485084647917372
+      },
+      "confusion": [
+        [
+          13622,
+          138
+        ],
+        [
+          3965,
+          37790
+        ]
+      ],
+      "labels": [
+        "True",
+        "False"
+      ],
+      "n_pixels": 55515
+    },
+    "test_bacc_ci95": [
+      0.9151447100018378,
+      0.9710582738312957
+    ]
+  },
+  "rf_binary": {
+    "test": {
+      "overall_accuracy": 0.9888678735476898,
+      "balanced_accuracy": 0.9891402001013665,
+      "kappa": 0.9703842795938182,
+      "f1_per_class": {
+        "True": 0.9778128814532921,
+        "False": 0.9925699721073387
+      },
+      "confusion": [
+        [
+          13618,
+          142
+        ],
+        [
+          476,
+          41279
+        ]
+      ],
+      "labels": [
+        "True",
+        "False"
+      ],
+      "n_pixels": 55515
+    },
+    "test_bacc_ci95": [
+      0.9805784782181318,
+      0.9952894232591706
+    ],
+    "feature_importance": {
+      "B02": 0.007090282906369228,
+      "B03": 0.02611836359176152,
+      "B04": 0.010548052715212669,
+      "B08": 0.06085335264176338,
+      "B11": 0.22164810852624545,
+      "B12": 0.11406704757088545,
+      "MNDWI": 0.13517553766059529,
+      "NDWI": 0.30258223798338124,
+      "green_blue": 0.004156212968067903,
+      "red_green": 0.09734867811854475,
+      "brightness": 0.02041212531717312
+    }
+  },
+  "rf_3class": {
+    "test": {
+      "overall_accuracy": 0.966477528595875,
+      "balanced_accuracy": 0.9398436269608009,
+      "kappa": 0.9377371659988629,
+      "f1_per_class": {
+        "brine": 0.9810939529513638,
+        "salt": 0.8740569564330863,
+        "background": 0.9803938718094488
+      },
+      "confusion": [
+        [
+          13596,
+          156,
+          8
+        ],
+        [
+          360,
+          6430,
+          800
+        ],
+        [
+          0,
+          537,
+          33628
+        ]
+      ],
+      "labels": [
+        "brine",
+        "salt",
+        "background"
+      ],
+      "n_pixels": 55515
+    },
+    "test_bacc_ci95": [
+      0.8810942873075915,
+      0.9787526722091914
+    ]
+  },
+  "rf_3class_brine_vs_rest": {
+    "test": {
+      "overall_accuracy": 0.9905611096100153,
+      "balanced_accuracy": 0.9897298366996851,
+      "kappa": 0.9748049129564882,
+      "f1_per_class": {
+        "True": 0.9810939529513638,
+        "False": 0.9937105408454762
+      },
+      "confusion": [
+        [
+          13596,
+          164
+        ],
+        [
+          360,
+          41395
+        ]
+      ],
+      "labels": [
+        "True",
+        "False"
+      ],
+      "n_pixels": 55515
+    },
+    "test_bacc_ci95": [
+      0.9817397742373565,
+      0.9958887040713565
+    ]
+  },
+  "production_3class": {
+    "test": {
+      "overall_accuracy": 0.9648383319823471,
+      "balanced_accuracy": 0.9354139025171736,
+      "kappa": 0.9346548930241736,
+      "f1_per_class": {
+        "brine": 0.9778128814532921,
+        "salt": 0.867064717589733,
+        "background": 0.9803367101523213
+      },
+      "confusion": [
+        [
+          13618,
+          127,
+          15
+        ],
+        [
+          476,
+          6317,
+          797
+        ],
+        [
+          0,
+          537,
+          33628
+        ]
+      ],
+      "labels": [
+        "brine",
+        "salt",
+        "background"
+      ],
+      "n_pixels": 55515
+    },
+    "test_bacc_ci95": [
+      0.8765761166552303,
+      0.9748042159073482
+    ]
+  },
+  "leave_one_month_out": [
+    {
+      "month": "2017-04",
+      "rf_balanced_accuracy": 0.9952670052604505,
+      "threshold": 0.38500000000000006,
+      "threshold_balanced_accuracy": 0.9525168517061249,
+      "n_pixels": 42818
+    },
+    {
+      "month": "2019-02",
+      "rf_balanced_accuracy": 0.9692448332602532,
+      "threshold": 0.4000000000000001,
+      "threshold_balanced_accuracy": 0.9790984623529688,
+      "n_pixels": 40806
+    },
+    {
+      "month": "2020-10",
+      "rf_balanced_accuracy": 0.9926019442842822,
+      "threshold": 0.37000000000000005,
+      "threshold_balanced_accuracy": 0.9745113811603507,
+      "n_pixels": 24758
+    },
+    {
+      "month": "2022-07",
+      "rf_balanced_accuracy": 0.9970670685950258,
+      "threshold": 0.40499999999999997,
+      "threshold_balanced_accuracy": 0.9826724988379874,
+      "n_pixels": 28558
+    },
+    {
+      "month": "2024-03",
+      "rf_balanced_accuracy": 0.9903218024008926,
+      "threshold": 0.32,
+      "threshold_balanced_accuracy": 0.9274915104144091,
+      "n_pixels": 30757
+    },
+    {
+      "month": "2026-11",
+      "rf_balanced_accuracy": 0.9983418231985568,
+      "threshold": 0.40499999999999997,
+      "threshold_balanced_accuracy": 0.9676177455474138,
+      "n_pixels": 43584
+    }
+  ],
+  "rf_binary_unscreened": {
+    "n_boxes": 127,
+    "n_dropped_by_screen": 13,
+    "n_relabelled_by_screen": 3,
+    "test": {
+      "overall_accuracy": 0.9691259776488508,
+      "balanced_accuracy": 0.9711077666256281,
+      "kappa": 0.9191308935714193,
+      "f1_per_class": {
+        "True": 0.9398626575105007,
+        "False": 0.9792319027445202
+      },
+      "confusion": [
+        [
+          14097,
+          361
+        ],
+        [
+          1443,
+          42530
+        ]
+      ],
+      "labels": [
+        "True",
+        "False"
+      ],
+      "n_pixels": 58431
+    },
+    "test_bacc_ci95": [
+      0.9523369917096387,
+      0.9842451358835141
+    ]
+  },
+  "screening": {
+    "by_status": {
+      "kept": 309,
+      "dropped": 43,
+      "relabelled": 7
+    },
+    "by_reason": {
+      "mixed surface": 12,
+      "no liquid signature": 12,
+      "ambiguous wetness": 11,
+      "possible liquid": 8,
+      "standing liquid over halite": 7
+    },
+    "by_visual_label": {
+      "background": {
+        "dropped": 9,
+        "kept": 85,
+        "relabelled": 0
+      },
+      "brine": {
+        "dropped": 17,
+        "kept": 168,
+        "relabelled": 0
+      },
+      "salt": {
+        "dropped": 17,
+        "kept": 56,
+        "relabelled": 7
+      }
+    }
+  },
+  "per_test_month": {
+    "2020-10": {
+      "mndwi_threshold": 0.9731481655101064,
+      "rf_binary": 0.9903889742889169,
+      "rf_3class": 0.9544085093987494,
+      "production_3class": 0.9517002291192987,
+      "n_pixels": 24758
+    },
+    "2024-03": {
+      "mndwi_threshold": 0.9274915104144091,
+      "rf_binary": 0.9882014266548657,
+      "rf_3class": 0.9363220718625285,
+      "production_3class": 0.9313347283994893,
+      "n_pixels": 30757
+    }
+  },
+  "production": {
+    "threshold": 0.37500000000000006,
+    "threshold_balanced_accuracy": 0.9662619119181972,
+    "n_pixels": 211281
+  },
+  "ambiguous_boxes": {
+    "n_boxes": 43,
+    "n_pixels": 9784,
+    "rf_brine_share": 0.4055600981193786,
+    "mndwi_brine_share": 0.7746320523303353,
+    "boxes": [
+      {
+        "month": "2026-11",
+        "complex": "SQM_North",
+        "visual_label": "brine",
+        "rf_brine_share": 0.865,
+        "mndwi_brine_share": 0.756,
+        "n_pixels": 156,
+        "box_id": 3,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2026-11",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.896,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 96,
+        "box_id": 27,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2026-11",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.689,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 45,
+        "box_id": 29,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2026-11",
+        "complex": "SQM_Central",
+        "visual_label": "background",
+        "rf_brine_share": 0.0,
+        "mndwi_brine_share": 0.416,
+        "n_pixels": 286,
+        "box_id": 36,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2026-11",
+        "complex": "SQM_Central",
+        "visual_label": "background",
+        "rf_brine_share": 0.125,
+        "mndwi_brine_share": 0.778,
+        "n_pixels": 72,
+        "box_id": 37,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2026-11",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.286,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 35,
+        "box_id": 53,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_North",
+        "visual_label": "salt",
+        "rf_brine_share": 0.607,
+        "mndwi_brine_share": 0.792,
+        "n_pixels": 1024,
+        "box_id": 68,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_North",
+        "visual_label": "salt",
+        "rf_brine_share": 0.115,
+        "mndwi_brine_share": 0.729,
+        "n_pixels": 96,
+        "box_id": 70,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_North",
+        "visual_label": "background",
+        "rf_brine_share": 0.0,
+        "mndwi_brine_share": 0.05,
+        "n_pixels": 343,
+        "box_id": 74,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_Central",
+        "visual_label": "brine",
+        "rf_brine_share": 0.571,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 70,
+        "box_id": 76,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.0,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 56,
+        "box_id": 90,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2017-04",
+        "complex": "SQM_Central",
+        "visual_label": "background",
+        "rf_brine_share": 1.0,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 121,
+        "box_id": 96,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2017-04",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.049,
+        "mndwi_brine_share": 0.0,
+        "n_pixels": 81,
+        "box_id": 103,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2017-04",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.04,
+        "mndwi_brine_share": 0.0,
+        "n_pixels": 25,
+        "box_id": 106,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2017-04",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.408,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 49,
+        "box_id": 110,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2019-02",
+        "complex": "SQM_North",
+        "visual_label": "background",
+        "rf_brine_share": 0.049,
+        "mndwi_brine_share": 0.882,
+        "n_pixels": 1029,
+        "box_id": 128,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2019-02",
+        "complex": "SQM_North",
+        "visual_label": "background",
+        "rf_brine_share": 0.197,
+        "mndwi_brine_share": 0.872,
+        "n_pixels": 1496,
+        "box_id": 129,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2019-02",
+        "complex": "SQM_North",
+        "visual_label": "background",
+        "rf_brine_share": 0.991,
+        "mndwi_brine_share": 0.662,
+        "n_pixels": 343,
+        "box_id": 131,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2019-02",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.077,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 91,
+        "box_id": 148,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2019-02",
+        "complex": "SQM_Central",
+        "visual_label": "background",
+        "rf_brine_share": 0.158,
+        "mndwi_brine_share": 0.245,
+        "n_pixels": 196,
+        "box_id": 152,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2019-02",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 1.0,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 25,
+        "box_id": 158,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2019-02",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.19,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 121,
+        "box_id": 166,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2020-10",
+        "complex": "SQM_North",
+        "visual_label": "salt",
+        "rf_brine_share": 0.387,
+        "mndwi_brine_share": 0.737,
+        "n_pixels": 708,
+        "box_id": 183,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2020-10",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.414,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 70,
+        "box_id": 213,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2020-10",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.88,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 108,
+        "box_id": 222,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2020-10",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.566,
+        "mndwi_brine_share": 0.893,
+        "n_pixels": 196,
+        "box_id": 225,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2020-10",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.106,
+        "mndwi_brine_share": 0.343,
+        "n_pixels": 198,
+        "box_id": 226,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2020-10",
+        "complex": "ALB_South",
+        "visual_label": "background",
+        "rf_brine_share": 0.382,
+        "mndwi_brine_share": 0.466,
+        "n_pixels": 238,
+        "box_id": 233,
+        "screen_reason": "possible liquid"
+      },
+      {
+        "month": "2022-07",
+        "complex": "SQM_Central",
+        "visual_label": "brine",
+        "rf_brine_share": 0.986,
+        "mndwi_brine_share": 0.667,
+        "n_pixels": 72,
+        "box_id": 258,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2022-07",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.148,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 182,
+        "box_id": 263,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2022-07",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.513,
+        "mndwi_brine_share": 0.829,
+        "n_pixels": 234,
+        "box_id": 265,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2022-07",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.87,
+        "mndwi_brine_share": 0.944,
+        "n_pixels": 108,
+        "box_id": 272,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2022-07",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.926,
+        "mndwi_brine_share": 0.981,
+        "n_pixels": 108,
+        "box_id": 275,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2022-07",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.061,
+        "mndwi_brine_share": 0.0,
+        "n_pixels": 49,
+        "box_id": 276,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2022-07",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 0.883,
+        "mndwi_brine_share": 0.805,
+        "n_pixels": 77,
+        "box_id": 283,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2022-07",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.522,
+        "mndwi_brine_share": 1.0,
+        "n_pixels": 182,
+        "box_id": 284,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2024-03",
+        "complex": "SQM_North",
+        "visual_label": "brine",
+        "rf_brine_share": 0.902,
+        "mndwi_brine_share": 0.835,
+        "n_pixels": 255,
+        "box_id": 299,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2024-03",
+        "complex": "SQM_Central",
+        "visual_label": "brine",
+        "rf_brine_share": 0.529,
+        "mndwi_brine_share": 0.939,
+        "n_pixels": 391,
+        "box_id": 318,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2024-03",
+        "complex": "SQM_Central",
+        "visual_label": "brine",
+        "rf_brine_share": 0.844,
+        "mndwi_brine_share": 0.933,
+        "n_pixels": 135,
+        "box_id": 321,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2024-03",
+        "complex": "SQM_Central",
+        "visual_label": "brine",
+        "rf_brine_share": 0.983,
+        "mndwi_brine_share": 0.6,
+        "n_pixels": 120,
+        "box_id": 323,
+        "screen_reason": "mixed surface"
+      },
+      {
+        "month": "2024-03",
+        "complex": "SQM_Central",
+        "visual_label": "salt",
+        "rf_brine_share": 0.424,
+        "mndwi_brine_share": 0.952,
+        "n_pixels": 210,
+        "box_id": 329,
+        "screen_reason": "ambiguous wetness"
+      },
+      {
+        "month": "2024-03",
+        "complex": "ALB_South",
+        "visual_label": "brine",
+        "rf_brine_share": 1.0,
+        "mndwi_brine_share": 0.968,
+        "n_pixels": 63,
+        "box_id": 340,
+        "screen_reason": "no liquid signature"
+      },
+      {
+        "month": "2024-03",
+        "complex": "ALB_South",
+        "visual_label": "salt",
+        "rf_brine_share": 0.388,
+        "mndwi_brine_share": 0.996,
+        "n_pixels": 224,
+        "box_id": 351,
+        "screen_reason": "ambiguous wetness"
+      }
+    ]
+  }
+}
